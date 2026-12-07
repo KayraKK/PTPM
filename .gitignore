@@ -1,0 +1,22 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Настройки IDE (PyCharm и VS Code)
+.idea/
+.vscode/
+
+# Кэш и скомпилированные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Отчеты о покрытии тестами (coverage)
+.coverage
+htmlcov/
+
+# Локальная база данных и логи программы
+*.db
+*.sqlite3
+*.log
